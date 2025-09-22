@@ -1,8 +1,10 @@
+# Tugas Individu PBP
+
 ## - Name : Angga Ziaurrohchman
 ## - NPM : 2406495943
 ## - Kelas : PBP E
 
-#Link :https://angga-ziaurrohchman-balbalan.pbp.cs.ui.ac.id/# 
+## Link pws :https://angga-ziaurrohchman-balbalan.pbp.cs.ui.ac.id/ 
 
 ### Cara Implementasi checklist step by step
 
