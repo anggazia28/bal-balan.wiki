@@ -1,3 +1,11 @@
+# Tugas Individu PBP
+
+## - Name : Angga Ziaurrohchman
+## - NPM : 2406495943
+## - Kelas : PBP E
+
+## Link pws :https://angga-ziaurrohchman-balbalan.pbp.cs.ui.ac.id/ 
+
 ### Mengapa kita perlu data delivery dalam pengimplementaian sebuah plaform
 
 Data delivery berguna agar data di platform kita yang ada pada database dapat dikirim ke sistem lain dan data dapat diakses dengan lebih cepat dan aman tanpa harus masuk ke sistem database terlebih dahulu, Selain itu dapat digunakan dengan API delivery
