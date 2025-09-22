@@ -1,5 +1,3 @@
-# Tugas Individu 2 PBP
-
 ## - Name : Angga Ziaurrohchman
 ## - NPM : 2406495943
 ## - Kelas : PBP E
