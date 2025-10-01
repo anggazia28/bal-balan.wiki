@@ -1,3 +1,11 @@
+# Tugas Individu PBP
+
+## - Name : Angga Ziaurrohchman
+## - NPM : 2406495943
+## - Kelas : PBP E
+
+## Link pws :https://angga-ziaurrohchman-balbalan.pbp.cs.ui.ac.id/ 
+
 ### Apa itu Django AuthenticationForm? apa kelebihan dan kekurangannya 
 Modul bawaan dari django yang memungkinkan/menyiapkan proses login user yang sudah berisi field username dan password beserta validasi input serta autentikasi ke database.
 
